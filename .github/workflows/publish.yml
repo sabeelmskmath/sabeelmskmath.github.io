@@ -17,6 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: python -m zipfile -e dashboard-site.zip dist
       - run: python scripts/add-gymat101-pyqs.py
+      - run: python scripts/add-gbmat401.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
