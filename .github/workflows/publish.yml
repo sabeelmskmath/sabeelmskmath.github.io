@@ -18,6 +18,7 @@ jobs:
       - run: python -m zipfile -e dashboard-site.zip dist
       - run: python scripts/add-gymat101-pyqs.py
       - run: python scripts/add-gbmat401.py
+      - run: python scripts/add-221tec100.py
       - run: python scripts/add-analytics.py
       - uses: actions/upload-pages-artifact@v3
         with:
