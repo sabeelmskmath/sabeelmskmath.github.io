@@ -37,6 +37,9 @@ body = (f'<div class="container guide"{attr}><header class="section-header"{attr
         f'<p{attr}>221TEC100 &middot; M.Tech Semester 1 (ECE) &middot; KTU 2022 Scheme</p>'
         f'<h1{attr}>Advanced Engineering Mathematics</h1>'
         f'<p{attr}>Exam preparation notes with worked problems, previous-year questions, model-paper questions and formula sheets.</p></header>')
+body += (f'<section class="card" id="syllabus"{attr}><h2{attr}>Course syllabus</h2>'
+         f'<p{attr}>KTU 2022 scheme: syllabus and model question paper for 221TEC100, in the ECE curriculum PDF (pages 2–8). Internal evaluation details may differ by programme.</p>'
+         f'<p{attr}><a href="https://www.adishankara.ac.in/images/curriculum-syllabus/report12.pdf#page=2"{attr}>View syllabus and model question paper (PDF)</a></p></section>')
 for module, topic, name, summary in resources:
     body += (f'<section class="card" id="module-{module}"{attr}>'
              f'<p{attr}>Module {module}</p><h2{attr}>{escape(topic)}</h2>'
@@ -60,7 +63,8 @@ card = ('<article class="card" id="221tec100"><p>221TEC100 &middot; M.Tech Semes
         '<h2><a href="/teaching/221tec100/">Advanced Engineering Mathematics</a></h2>'
         '<p>Exam preparation notes for Modules 1 and 2 and the random-process portion of Module 3, including detailed previous-year and model question solutions.</p>'
         '<div style="display:flex;gap:1rem;flex-wrap:wrap">'
-        '<a href="/teaching/221tec100/">Browse course materials</a></div></article>')
+        '<a href="/teaching/221tec100/">Browse course materials</a>'
+        '<a href="/teaching/221tec100/#syllabus">View syllabus</a></div></article>')
 listing = listing[:anchor.end()] + card + listing[anchor.end():]
 listing_path.write_text(listing, encoding="utf-8")
 assert listing.count('id="221tec100"') == 1
